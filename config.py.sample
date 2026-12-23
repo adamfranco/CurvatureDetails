@@ -1,4 +1,7 @@
 config = {
+  # Read the roads from PostGIS, or from an SQLite file (see SqliteSource in
+  # cdetails/cdetails.py), which is used if both are given.
   'database': "dbname=curvature user=username password=password host=localhost",
+  # 'sqlite': '/srv/curvature-tiles/current/details.sqlite',
   'CORS_allow_origin': '*',
 }

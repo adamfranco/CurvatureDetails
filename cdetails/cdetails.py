@@ -11,6 +11,7 @@ class PostgisSource(object):
     """Reads road details from curvature's PostGIS database."""
 
     def __init__(self, database):
+        # Imported here so that psycopg2 needn't be installed to use SQLite.
         import psycopg2
         import psycopg2.extras
         self.cursor_factory = psycopg2.extras.RealDictCursor
